@@ -5,7 +5,7 @@
 
 Name:		signon-ui
 Version:	0.17
-Release:	0.%{snapshot}.1
+Release:	0.%{snapshot}.2
 Group:		System/Libraries
 Summary:	A framework for centrally storing authentication credentials
 License:	LGPLv2
